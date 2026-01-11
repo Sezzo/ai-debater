@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0b0f14"/>
+  <rect x="40" y="40" width="1120" height="595" rx="20" fill="#0f1620" stroke="#1a2430" stroke-width="2"/>
+  <text x="600" y="330" text-anchor="middle" fill="#8aa0b8" font-size="28" font-family="Arial, sans-serif">
+    Screenshot placeholder
+  </text>
+  <text x="600" y="370" text-anchor="middle" fill="#64748b" font-size="16" font-family="Arial, sans-serif">
+    Replace docs/screenshot.svg with a real capture
+  </text>
+</svg>

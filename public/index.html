@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI-Debater</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+    <header>
+        <h1 id="app-title"></h1>
+        <div class="controls">
+            <label>
+                <span id="label-rounds"></span>
+                <input id="rounds" type="number" min="1" max="8" step="1" />
+            </label>
+            <label>
+                <span id="label-max-words"></span>
+                <input id="maxWords" type="number" min="80" max="800" step="10" />
+            </label>
+            <label>
+                <span id="label-max-history"></span>
+                <input id="maxHistoryChars" type="number" min="2000" max="60000" step="1000" />
+            </label>
+            <label>
+                <span id="label-language"></span>
+                <select id="locale">
+                    <option value="de" id="opt-de"></option>
+                    <option value="en" id="opt-en"></option>
+                </select>
+            </label>
+            <button id="reset" type="button"></button>
+        </div>
+        <div id="status" class="status"></div>
+        <div id="round-indicator" class="round-indicator"></div>
+        <div class="turn-indicator" aria-live="polite">
+            <div class="turn-item" id="turn-codex" data-state="idle">
+                <span class="turn-dot" aria-hidden="true"></span>
+                <span class="turn-name">Codex</span>
+                <span class="turn-state"></span>
+            </div>
+            <div class="turn-item" id="turn-gemini" data-state="idle">
+                <span class="turn-dot" aria-hidden="true"></span>
+                <span class="turn-name">Gemini</span>
+                <span class="turn-state"></span>
+            </div>
+        </div>
+    </header>
+
+    <main id="chat" class="chat"></main>
+
+    <footer>
+        <form id="form">
+            <input id="input" autocomplete="off" placeholder="" />
+            <button id="send" type="submit"></button>
+        </form>
+        <div class="hint" id="hint"></div>
+    </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
